@@ -1,0 +1,6 @@
+Ranker,NDCG@10,NDCG@50,Precision@20,Kendall tau,Low-support share@50,NDCG@10 CI low,NDCG@10 CI high
+Raw mean,0.769,0.892,0.85,0.779,0.1,0.627,0.982
+Popularity,0.888,0.875,0.85,0.235,0.0,0.84,0.924
+Wilson lower bound,0.975,0.981,1.0,0.764,0.0,0.955,0.995
+Bayesian mean (EB),0.981,0.977,1.0,0.786,0.0,0.962,0.994
+Bayesian lower bound (EB),0.975,0.978,1.0,0.773,0.0,0.952,0.995

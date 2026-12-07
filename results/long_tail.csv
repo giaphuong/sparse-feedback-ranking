@@ -1,0 +1,6 @@
+Ranker,Low-support items in top-50,Their true positive rate,Low-support items truly in best 20%,...of which reach top-50
+Raw mean,35.8,0.54,56.8,9.0
+Popularity,0.0,,56.8,0.0
+Wilson lower bound,0.0,,56.8,0.0
+Bayesian mean (EB),0.0,,56.8,0.0
+Bayesian lower bound (EB),0.0,,56.8,0.0
